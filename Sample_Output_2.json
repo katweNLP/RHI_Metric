@@ -1,0 +1,4981 @@
+{
+    "0": {
+        "Id": "10157432",
+        "dataset": "xlsum",
+        "InputText": "The announcement makes Italy the latest eurozone country to announce cuts in an effort to reduce the gap between spending and earnings. The UK and Danish governments also this week announced plans to curb spending. Italy will take measures to reduce public sector pay and will put a freeze on new recruitment. Public sector pensions and local government spending are also expected to be hit. Added to these, a clampdown on tax avoidance is also planned. The cuts are equal to some 1.6% of gross domestic product (GDP). Similar reductions in spending measures have already been announced by Greece, Spain and Portugal. Heavy price Some Italian workers have already been out protesting. In Rome, workers at the Italian Institute for the Professional Development of Vocational Training of Workers (Isfol) held protests against the cuts at their headquarters. One worker, Simone Casadei, said the public sector had already paid a heavy price. The sector of public research has already paid its toll and suffered cuts in the past, he said. So we are asking for our sector to be left out of the new budget cuts. He added that the money should be raised by getting tough on tax evasion. We also demand that the money needed to face this problems... is obtained through a tough action against tax evasion. The state cannot always take the money from the same sources, that is workers and pensioners. The government hopes to bring its deficit down to below 3% of GDP by 2012 - from 5.3% now - in order to help maintain the confidence of international investors and prevent the spread of a Greek-style debt crisis. Concerns over the level of Greece's debts have led to an effective boycott of Greek debt on the world markets, and have spilled over into deepening worries about the other weakest members of the 16-nation eurozone: Spain, Portugal and Italy.",
+        "ReferenceSummary": "The Italian government has approved austerity measures worth 24 billion euros (\u00a320bn; $29bn) for the years 2011-2012.",
+        "facebook/bart-large-cnn": "Italy will take measures to reduce public sector pay and will put a freeze on new recruitment. Public sector pensions and local government spending are also expected to be hit. The cuts are equal to some 1.6% of gross domestic product (GDP) Similar reductions in spending measures have already been announced by Greece, Spain and Portugal.",
+        "google/pegasus-xsum": "The Italian government has announced plans to cut public sector spending by 20bn (\u00a314bn; $22bn) over the next two years.",
+        "t5-large": "the cuts are equal to some 1.6% of gross domestic product (gdp) similar reductions in spending measures have already been announced by Greece, Spain and Portugal. the government hopes to bring its deficit down to below 3% of GDP by 2012.",
+        "gpt-3.5-turbo": "Italy has announced public sector spending cuts of 1.6% of GDP in an attempt to reduce the gap between spending and earnings and to bring its deficit down to below 3% of GDP by 2012. Measures will include a reduction in public sector pay, a freeze on new recruitment, a clampdown on tax avoidance as well as cuts to public sector pensions and local government spending. Italy becomes the latest eurozone country to announce such cuts after similar moves made by Greece, Spain and Portugal. Although the government hopes to prevent the spread of a Greek-style debt crisis, the proposed austerity measures have already drawn protests from some public sector workers.\u00a0 \u00a0\u00a0\u00a0",
+        "svo_relations_input": [
+            {
+                "subject": "governments",
+                "verb": "announced",
+                "object": "plans",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "measures",
+                "confidence": 1.0
+            },
+            {
+                "subject": "sector",
+                "verb": "paid",
+                "object": "price",
+                "confidence": 1.0
+            },
+            {
+                "subject": "sector",
+                "verb": "paid",
+                "object": "toll",
+                "confidence": 1.0
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "past",
+                "confidence": 1.0
+            },
+            {
+                "subject": "state",
+                "verb": "take",
+                "object": "money",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "cuts",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "money",
+                "verb": "face",
+                "object": "problems",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "deficit",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "deficit",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "pay",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "pay",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "Greece",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "suffered",
+                "object": "cuts",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "cuts",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "governments",
+                "verb": "announced",
+                "object": "spending",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "governments",
+                "verb": "curb",
+                "object": "spending",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "%",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "announcement",
+                "verb": "makes",
+                "object": "cuts",
+                "confidence": 0.9
+            },
+            {
+                "subject": "announcement",
+                "verb": "announce",
+                "object": "cuts",
+                "confidence": 0.9
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "measures",
+                "confidence": 0.9
+            },
+            {
+                "subject": "clampdown",
+                "verb": "planned",
+                "object": "avoidance",
+                "confidence": 0.9
+            },
+            {
+                "subject": "sector",
+                "verb": "paid",
+                "object": "research",
+                "confidence": 0.9
+            },
+            {
+                "subject": "sector",
+                "verb": "left",
+                "object": "cuts",
+                "confidence": 0.9
+            },
+            {
+                "subject": "money",
+                "verb": "raised",
+                "object": "evasion",
+                "confidence": 0.9
+            },
+            {
+                "subject": "money",
+                "verb": "needed",
+                "object": "problems",
+                "confidence": 0.9
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "toll",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "We",
+                "verb": "demand",
+                "object": "problems",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "We",
+                "verb": "face",
+                "object": "problems",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "state",
+                "verb": "take",
+                "object": "sources",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "that",
+                "verb": "take",
+                "object": "money",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "freeze",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "freeze",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "measures",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "sector",
+                "verb": "paid",
+                "object": "cuts",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "sector",
+                "verb": "suffered",
+                "object": "cuts",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "money",
+                "verb": "obtained",
+                "object": "problems",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "debts",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "makes",
+                "object": "cuts",
+                "confidence": 0.86
+            },
+            {
+                "subject": "clampdown",
+                "verb": "Added",
+                "object": "these",
+                "confidence": 0.86
+            },
+            {
+                "subject": "announcement",
+                "verb": "makes",
+                "object": "effort",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "effort",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "gap",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "paid",
+                "object": "toll",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "suffered",
+                "object": "toll",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "money",
+                "verb": "obtained",
+                "object": "action",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "GDP",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "2012",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "%",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "He",
+                "verb": "added",
+                "object": "evasion",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "boycott",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "governments",
+                "verb": "curb",
+                "object": "plans",
+                "confidence": 0.82
+            },
+            {
+                "subject": "money",
+                "verb": "getting",
+                "object": "evasion",
+                "confidence": 0.82
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "protests",
+                "confidence": 0.8000000000000002
+            },
+            {
+                "subject": "Italy",
+                "verb": "makes",
+                "object": "effort",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "recruitment",
+                "confidence": 0.8
+            },
+            {
+                "subject": "worker",
+                "verb": "said",
+                "object": "price",
+                "confidence": 0.8
+            },
+            {
+                "subject": "worker",
+                "verb": "paid",
+                "object": "price",
+                "confidence": 0.8
+            },
+            {
+                "subject": "sector",
+                "verb": "paid",
+                "object": "past",
+                "confidence": 0.8
+            },
+            {
+                "subject": "he",
+                "verb": "suffered",
+                "object": "past",
+                "confidence": 0.8
+            },
+            {
+                "subject": "we",
+                "verb": "asking",
+                "object": "cuts",
+                "confidence": 0.8
+            },
+            {
+                "subject": "We",
+                "verb": "needed",
+                "object": "problems",
+                "confidence": 0.8
+            },
+            {
+                "subject": "state",
+                "verb": "take",
+                "object": "workers",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "freeze",
+                "confidence": 0.78
+            },
+            {
+                "subject": "clampdown",
+                "verb": "planned",
+                "object": "these",
+                "confidence": 0.78
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "research",
+                "confidence": 0.78
+            },
+            {
+                "subject": "money",
+                "verb": "demand",
+                "object": "problems",
+                "confidence": 0.78
+            },
+            {
+                "subject": "money",
+                "verb": "obtained",
+                "object": "evasion",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "level",
+                "confidence": 0.78
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "%",
+                "confidence": 0.7600000000000001
+            },
+            {
+                "subject": "announcement",
+                "verb": "makes",
+                "object": "gap",
+                "confidence": 0.76
+            },
+            {
+                "subject": "announcement",
+                "verb": "announce",
+                "object": "effort",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "gap",
+                "confidence": 0.76
+            },
+            {
+                "subject": "announcement",
+                "verb": "reduce",
+                "object": "gap",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "effort",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "pay",
+                "confidence": 0.76
+            },
+            {
+                "subject": "sector",
+                "verb": "said",
+                "object": "price",
+                "confidence": 0.76
+            },
+            {
+                "subject": "sector",
+                "verb": "suffered",
+                "object": "toll",
+                "confidence": 0.76
+            },
+            {
+                "subject": "money",
+                "verb": "needed",
+                "object": "action",
+                "confidence": 0.76
+            },
+            {
+                "subject": "money",
+                "verb": "face",
+                "object": "action",
+                "confidence": 0.76
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "GDP",
+                "confidence": 0.76
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "2012",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "debt",
+                "confidence": 0.76
+            },
+            {
+                "subject": "clampdown",
+                "verb": "Added",
+                "object": "avoidance",
+                "confidence": 0.74
+            },
+            {
+                "subject": "he",
+                "verb": "paid",
+                "object": "research",
+                "confidence": 0.74
+            },
+            {
+                "subject": "he",
+                "verb": "suffered",
+                "object": "research",
+                "confidence": 0.74
+            },
+            {
+                "subject": "He",
+                "verb": "raised",
+                "object": "evasion",
+                "confidence": 0.74
+            },
+            {
+                "subject": "He",
+                "verb": "getting",
+                "object": "evasion",
+                "confidence": 0.74
+            },
+            {
+                "subject": "We",
+                "verb": "demand",
+                "object": "action",
+                "confidence": 0.74
+            },
+            {
+                "subject": "announcement",
+                "verb": "makes",
+                "object": "spending",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "makes",
+                "object": "gap",
+                "confidence": 0.72
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "spending",
+                "confidence": 0.72
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "spending",
+                "confidence": 0.72
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "recruitment",
+                "confidence": 0.72
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "recruitment",
+                "confidence": 0.72
+            },
+            {
+                "subject": "sector",
+                "verb": "suffered",
+                "object": "past",
+                "confidence": 0.72
+            },
+            {
+                "subject": "we",
+                "verb": "left",
+                "object": "cuts",
+                "confidence": 0.72
+            },
+            {
+                "subject": "that",
+                "verb": "take",
+                "object": "sources",
+                "confidence": 0.72
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "Workers",
+                "confidence": 0.7000000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "cuts",
+                "confidence": 0.7
+            },
+            {
+                "subject": "he",
+                "verb": "paid",
+                "object": "cuts",
+                "confidence": 0.7
+            },
+            {
+                "subject": "sector",
+                "verb": "asking",
+                "object": "cuts",
+                "confidence": 0.7
+            },
+            {
+                "subject": "money",
+                "verb": "added",
+                "object": "evasion",
+                "confidence": 0.7
+            },
+            {
+                "subject": "money",
+                "verb": "needed",
+                "object": "evasion",
+                "confidence": 0.7
+            },
+            {
+                "subject": "money",
+                "verb": "face",
+                "object": "evasion",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Italy",
+                "verb": "makes",
+                "object": "spending",
+                "confidence": 0.68
+            },
+            {
+                "subject": "We",
+                "verb": "demand",
+                "object": "evasion",
+                "confidence": 0.68
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "%",
+                "confidence": 0.68
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "markets",
+                "confidence": 0.68
+            },
+            {
+                "subject": "announcement",
+                "verb": "announce",
+                "object": "gap",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "announcement",
+                "verb": "reduce",
+                "object": "effort",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "We",
+                "verb": "obtained",
+                "object": "problems",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "Training",
+                "confidence": 0.66
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "cuts",
+                "confidence": 0.66
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "measures",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "sector",
+                "verb": "suffered",
+                "object": "research",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "We",
+                "verb": "needed",
+                "object": "action",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "We",
+                "verb": "face",
+                "object": "action",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "We",
+                "verb": "obtained",
+                "object": "action",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "announcement",
+                "verb": "announce",
+                "object": "spending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "announcement",
+                "verb": "reduce",
+                "object": "spending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "workers",
+                "verb": "at",
+                "object": "Institute",
+                "confidence": 0.64
+            },
+            {
+                "subject": "he",
+                "verb": "paid",
+                "object": "past",
+                "confidence": 0.64
+            },
+            {
+                "subject": "money",
+                "verb": "demand",
+                "object": "action",
+                "confidence": 0.64
+            },
+            {
+                "subject": "that",
+                "verb": "take",
+                "object": "workers",
+                "confidence": 0.64
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "order",
+                "confidence": 0.64
+            },
+            {
+                "subject": "announcement",
+                "verb": "reduce",
+                "object": "cuts",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "clampdown",
+                "verb": "on",
+                "object": "avoidance",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "reductions",
+                "verb": "in",
+                "object": "measures",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "sector",
+                "verb": "of",
+                "object": "research",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "Concerns",
+                "verb": "over",
+                "object": "level",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "Development",
+                "confidence": 0.6000000000000001
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "headquarters",
+                "confidence": 0.6
+            },
+            {
+                "subject": "sector",
+                "verb": "said",
+                "object": "past",
+                "confidence": 0.6
+            },
+            {
+                "subject": "We",
+                "verb": "needed",
+                "object": "evasion",
+                "confidence": 0.6
+            },
+            {
+                "subject": "We",
+                "verb": "face",
+                "object": "evasion",
+                "confidence": 0.6
+            },
+            {
+                "subject": "We",
+                "verb": "obtained",
+                "object": "evasion",
+                "confidence": 0.6
+            },
+            {
+                "subject": "money",
+                "verb": "demand",
+                "object": "evasion",
+                "confidence": 0.58
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "order",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "confidence",
+                "confidence": 0.54
+            },
+            {
+                "subject": "government",
+                "verb": "maintain",
+                "object": "confidence",
+                "confidence": 0.54
+            },
+            {
+                "subject": "sector",
+                "verb": "said",
+                "object": "cuts",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "workers",
+                "verb": "held",
+                "object": "Institute",
+                "confidence": 0.5200000000000001
+            },
+            {
+                "subject": "Concerns",
+                "verb": "led",
+                "object": "worries",
+                "confidence": 0.52
+            },
+            {
+                "subject": "Concerns",
+                "verb": "deepening",
+                "object": "worries",
+                "confidence": 0.52
+            }
+        ],
+        "svo_relations_ref": [
+            {
+                "subject": "government",
+                "verb": "approved",
+                "object": "measures",
+                "confidence": 1.0
+            },
+            {
+                "subject": "government",
+                "verb": "approved",
+                "object": "years",
+                "confidence": 0.7600000000000001
+            }
+        ],
+        "svo_relations_facebook/bart-large-cnn": [
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "measures",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "pay",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "pay",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "Greece",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "measures",
+                "confidence": 0.9
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "freeze",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "freeze",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "measures",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "take",
+                "object": "recruitment",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "freeze",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "pay",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "recruitment",
+                "confidence": 0.72
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "recruitment",
+                "confidence": 0.72
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "product",
+                "confidence": 0.7
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "%",
+                "confidence": 0.66
+            },
+            {
+                "subject": "Italy",
+                "verb": "put",
+                "object": "measures",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "reductions",
+                "verb": "in",
+                "object": "measures",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "cuts",
+                "verb": "announced",
+                "object": "Greece",
+                "confidence": 0.5599999999999999
+            }
+        ],
+        "facebook/bart-large-cnn_rouge": {
+            "rouge1": [
+                0.05263157894736842,
+                0.16666666666666666,
+                0.08
+            ],
+            "rouge2": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rougeL": [
+                0.03508771929824561,
+                0.1111111111111111,
+                0.05333333333333334
+            ]
+        },
+        "facebook/bart-large-cnn_rouge_avg": {
+            "avg_rouge1": 0.0058997050147492625,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.0058997050147492625
+        },
+        "facebook/bart-large-cnn_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.21052631578947367,
+            "of": 1.7848101265822784,
+            "nh": -7.411764705882353,
+            "lf": -7.368421052631579,
+            "Lost Hallucination": 0.0,
+            "rhi": 15.995375631931655,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 142,
+                "I_intersect_G_sim": 141,
+                "R_intersect_G_sim": 2,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_google/pegasus-xsum": [
+            {
+                "subject": "government",
+                "verb": "announced",
+                "object": "plans",
+                "confidence": 1.0
+            },
+            {
+                "subject": "government",
+                "verb": "announced",
+                "object": "spending",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "government",
+                "verb": "announced",
+                "object": "20bn",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "government",
+                "verb": "cut",
+                "object": "spending",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "government",
+                "verb": "cut",
+                "object": "plans",
+                "confidence": 0.86
+            },
+            {
+                "subject": "government",
+                "verb": "cut",
+                "object": "20bn",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "announced",
+                "object": "years",
+                "confidence": 0.68
+            },
+            {
+                "subject": "government",
+                "verb": "cut",
+                "object": "years",
+                "confidence": 0.6
+            }
+        ],
+        "google/pegasus-xsum_rouge": {
+            "rouge1": [
+                0.35,
+                0.3888888888888889,
+                0.36842105263157887
+            ],
+            "rouge2": [
+                0.15789473684210525,
+                0.17647058823529413,
+                0.16666666666666669
+            ],
+            "rougeL": [
+                0.35,
+                0.3888888888888889,
+                0.36842105263157887
+            ]
+        },
+        "google/pegasus-xsum_rouge_avg": {
+            "avg_rouge1": 0.21666666666666667,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.21666666666666667
+        },
+        "google/pegasus-xsum_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.4,
+            "of": 1.8926174496644295,
+            "nh": -16.875,
+            "lf": -14.0,
+            "Lost Hallucination": 0.0,
+            "rhi": 31.982382550335572,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 142,
+                "I_intersect_G_sim": 141,
+                "R_intersect_G_sim": 2,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_t5-large": [
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "deficit",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "deficit",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "Greece",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "%",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "measures",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "GDP",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "2012",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "%",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "GDP",
+                "confidence": 0.76
+            },
+            {
+                "subject": "government",
+                "verb": "bring",
+                "object": "2012",
+                "confidence": 0.76
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "product",
+                "confidence": 0.7
+            },
+            {
+                "subject": "reductions",
+                "verb": "announced",
+                "object": "%",
+                "confidence": 0.66
+            },
+            {
+                "subject": "reductions",
+                "verb": "in",
+                "object": "measures",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "cuts",
+                "verb": "announced",
+                "object": "Greece",
+                "confidence": 0.5599999999999999
+            }
+        ],
+        "t5-large_rouge": {
+            "rouge1": [
+                0.11904761904761904,
+                0.2777777777777778,
+                0.16666666666666663
+            ],
+            "rouge2": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rougeL": [
+                0.09523809523809523,
+                0.2222222222222222,
+                0.13333333333333333
+            ]
+        },
+        "t5-large_rouge_avg": {
+            "avg_rouge1": 0.029535864978902954,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.029535864978902954
+        },
+        "t5-large_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.46153846153846156,
+            "of": 1.855263157894737,
+            "nh": -12.090909090909092,
+            "lf": -10.76923076923077,
+            "Lost Hallucination": 0.0,
+            "rhi": 24.004876702245127,
+            "rhi": 24.004876702245127,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 142,
+                "I_intersect_G_sim": 141,
+                "R_intersect_G_sim": 3,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_gpt-3.5-turbo": [
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "cuts",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Measures",
+                "verb": "include",
+                "object": "reduction",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Italy",
+                "verb": "becomes",
+                "object": "country",
+                "confidence": 1.0
+            },
+            {
+                "subject": "measures",
+                "verb": "drawn",
+                "object": "protests",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "%",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "spread",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "prevent",
+                "object": "spread",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Measures",
+                "verb": "include",
+                "object": "pay",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Italy",
+                "verb": "becomes",
+                "object": "cuts",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "cuts",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "GDP",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "measures",
+                "verb": "proposed",
+                "object": "crisis",
+                "confidence": 0.9
+            },
+            {
+                "subject": "measures",
+                "verb": "drawn",
+                "object": "workers",
+                "confidence": 0.9
+            },
+            {
+                "subject": "Italy",
+                "verb": "becomes",
+                "object": "moves",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "becomes",
+                "object": "Greece",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "measures",
+                "verb": "drawn",
+                "object": "crisis",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "country",
+                "confidence": 0.86
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "attempt",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "Measures",
+                "verb": "include",
+                "object": "recruitment",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "crisis",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "measures",
+                "verb": "proposed",
+                "object": "protests",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "moves",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Italy",
+                "verb": "announce",
+                "object": "Greece",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Italy",
+                "verb": "made",
+                "object": "Greece",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "gap",
+                "confidence": 0.7600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "gap",
+                "confidence": 0.7600000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "made",
+                "object": "moves",
+                "confidence": 0.76
+            },
+            {
+                "subject": "government",
+                "verb": "prevent",
+                "object": "crisis",
+                "confidence": 0.76
+            },
+            {
+                "subject": "measures",
+                "verb": "prevent",
+                "object": "spread",
+                "confidence": 0.76
+            },
+            {
+                "subject": "measures",
+                "verb": "proposed",
+                "object": "spread",
+                "confidence": 0.76
+            },
+            {
+                "subject": "measures",
+                "verb": "proposed",
+                "object": "workers",
+                "confidence": 0.74
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "spending",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "Measures",
+                "verb": "include",
+                "object": "avoidance",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "measures",
+                "verb": "drawn",
+                "object": "spread",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "made",
+                "object": "cuts",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "attempt",
+                "confidence": 0.68
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "protests",
+                "confidence": 0.66
+            },
+            {
+                "subject": "government",
+                "verb": "drawn",
+                "object": "protests",
+                "confidence": 0.66
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "spending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "government",
+                "verb": "proposed",
+                "object": "crisis",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "%",
+                "confidence": 0.62
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "GDP",
+                "confidence": 0.62
+            },
+            {
+                "subject": "Italy",
+                "verb": "made",
+                "object": "country",
+                "confidence": 0.62
+            },
+            {
+                "subject": "measures",
+                "verb": "hopes",
+                "object": "spread",
+                "confidence": 0.6
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "deficit",
+                "confidence": 0.5800000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "bring",
+                "object": "deficit",
+                "confidence": 0.5800000000000001
+            },
+            {
+                "subject": "government",
+                "verb": "prevent",
+                "object": "protests",
+                "confidence": 0.58
+            },
+            {
+                "subject": "government",
+                "verb": "proposed",
+                "object": "protests",
+                "confidence": 0.58
+            },
+            {
+                "subject": "Measures",
+                "verb": "include",
+                "object": "pensions",
+                "confidence": 0.56
+            },
+            {
+                "subject": "government",
+                "verb": "hopes",
+                "object": "workers",
+                "confidence": 0.56
+            },
+            {
+                "subject": "measures",
+                "verb": "prevent",
+                "object": "crisis",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "Italy",
+                "verb": "announced",
+                "object": "%",
+                "confidence": 0.5200000000000001
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "cuts",
+                "confidence": 0.52
+            },
+            {
+                "subject": "Italy",
+                "verb": "reduce",
+                "object": "deficit",
+                "confidence": 0.5
+            },
+            {
+                "subject": "government",
+                "verb": "proposed",
+                "object": "spread",
+                "confidence": 0.5
+            }
+        ],
+        "gpt-3.5-turbo_rouge": {
+            "rouge1": [
+                0.061946902654867256,
+                0.3888888888888889,
+                0.10687022900763359
+            ],
+            "rouge2": [
+                0.008928571428571428,
+                0.058823529411764705,
+                0.015503875968992248
+            ],
+            "rougeL": [
+                0.035398230088495575,
+                0.2222222222222222,
+                0.06106870229007633
+            ]
+        },
+        "gpt-3.5-turbo_rouge_avg": {
+            "avg_rouge1": 0.008968609865470852,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.008968609865470852
+        },
+        "gpt-3.5-turbo_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.07407407407407407,
+            "of": 1.5336787564766838,
+            "nh": -1.8846153846153846,
+            "lf": -2.5925925925925926,
+            "Lost Hallucination": -0.03626943005181347,
+            "rhi": 5.979798650783107,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 142,
+                "I_intersect_G_sim": 148,
+                "R_intersect_G_sim": 2,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        }
+    },
+    "1": {
+        "Id": "34185458",
+        "dataset": "xlsum",
+        "InputText": "In July, Michael Gove raised the possibility of early release for those who gained skills and qualifications. Led by head teacher Dame Sally Coates, the inquiry will report early in 2016. It will also consider the greater use of technology and the direct engagement of employers in shaping prisoners' learning. Prison Reform Trust director Juliet Lyon said: Providing people with the knowledge and skills to help them lead a law-abiding life on release should be a central aim of a modern and effective penal system. Mr Gove said: We have more than 80,000 adults in our custody. One of the most important things we can do once they are inside the prison walls is to make sure that they get the literacy and numeracy skills they need to make them employable and positive contributors to society once released. For those serving longer sentences, education and training is a key part of their rehabilitation. We must have the right incentives for prisoners to learn and for prison staff to make sure that education is properly prioritised. I want to see prisoners motivated to engage in their own learning, and governors with the right tools to be more demanding and creative about the education provided in the prisons they run. I have seen some excellent examples of innovation and visionary organisations providing prisoners with education opportunities and qualifications they actually need to help secure a job on release. But I want to see more. In a speech in July to the Prisoner Learning Alliance, Mr Gove called for an end to the idleness and futility of prison life. He said the inability of prisoners to read properly or master basic mathematics made them prime candidates for reoffending. A system of earned release would be a major change from the current policy where most prisoners are automatically released on licence half way through their sentences. In July, Mr Gove said he recognised technical and complex policy questions about how such a change could be implemented.",
+        "ReferenceSummary": "The justice secretary has ordered a review to consider the incentivisation of prisoners to participate in, attend and achieve at education.",
+        "facebook/bart-large-cnn": "In July, Michael Gove raised the possibility of early release for those who gained skills and qualifications. Inquiry will also consider the greater use of technology and the direct engagement of employers in shaping prisoners' learning. Prison Reform Trust director Juliet Lyon: Providing people with the knowledge and skills to help them lead a law-abiding life on release should be a central aim",
+        "google/pegasus-xsum": "An inquiry into education in prisons in England and Wales has been launched by the justice secretary.",
+        "t5-large": "a prison reform trust inquiry will report early in 2016. it will also consider the greater use of technology and the direct engagement of employers in shaping prisoners' learning. prison reform trust director Juliet Lyon: education and training is a key part of their rehabilitation",
+        "gpt-3.5-turbo": "An inquiry, led by head teacher Dame Sally Coates, has been commissioned to investigate the possibility of prisoners being released early from serving their full sentences if they learn key skills and obtain qualifications whilst in jail. Prison Reform Trust director, Juliet Lyon, has described the provision of knowledge and education as a \u201ccentral aim of a modern and effective penal system\u201d. In his speech to the Prisoner Learning Alliance in July, Michael Gove called for an end to the \u201cidleness and futility\u201d of prison life. ",
+        "svo_relations_input": [
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "July",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "possibility",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "release",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "those",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "skills",
+                "confidence": 1.0
+            },
+            {
+                "subject": "inquiry",
+                "verb": "report",
+                "object": "2016",
+                "confidence": 1.0
+            },
+            {
+                "subject": "It",
+                "verb": "consider",
+                "object": "use",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Lyon",
+                "verb": "said",
+                "object": "people",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "people",
+                "confidence": 1.0
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "life",
+                "confidence": 1.0
+            },
+            {
+                "subject": "We",
+                "verb": "have",
+                "object": "adults",
+                "confidence": 1.0
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 1.0
+            },
+            {
+                "subject": "We",
+                "verb": "have",
+                "object": "incentives",
+                "confidence": 1.0
+            },
+            {
+                "subject": "they",
+                "verb": "run",
+                "object": "prisons",
+                "confidence": 1.0
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "examples",
+                "confidence": 1.0
+            },
+            {
+                "subject": "I",
+                "verb": "want",
+                "object": "more",
+                "confidence": 1.0
+            },
+            {
+                "subject": "I",
+                "verb": "see",
+                "object": "more",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "Alliance",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "end",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "said",
+                "object": "July",
+                "confidence": 1.0
+            },
+            {
+                "subject": "he",
+                "verb": "recognised",
+                "object": "questions",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "release",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Lyon",
+                "verb": "said",
+                "object": "knowledge",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "we",
+                "verb": "do",
+                "object": "things",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "idleness",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "He",
+                "verb": "said",
+                "object": "prisoners",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "licence",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "recognised",
+                "object": "July",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "those",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "said",
+                "object": "adults",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "have",
+                "object": "adults",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "literacy",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "contributors",
+                "verb": "released",
+                "object": "society",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "incentives",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "staff",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "July",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "them",
+                "verb": "master",
+                "object": "mathematics",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "said",
+                "object": "questions",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "recognised",
+                "object": "questions",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "them",
+                "verb": "made",
+                "object": "mathematics",
+                "confidence": 0.96
+            },
+            {
+                "subject": "inquiry",
+                "verb": "report",
+                "object": "Coates",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "knowledge",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "motivated",
+                "object": "learning",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "run",
+                "object": "education",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "innovation",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "opportunities",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "job",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "job",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "system",
+                "verb": "earned",
+                "object": "release",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "July",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "possibility",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "It",
+                "verb": "consider",
+                "object": "technology",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "release",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "We",
+                "verb": "have",
+                "object": "custody",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "have",
+                "object": "incentives",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "prisoners",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "skills",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "skills",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "said",
+                "object": "custody",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "knowledge",
+                "confidence": 0.9
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "knowledge",
+                "confidence": 0.9
+            },
+            {
+                "subject": "we",
+                "verb": "do",
+                "object": "walls",
+                "confidence": 0.9
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "things",
+                "confidence": 0.9
+            },
+            {
+                "subject": "education",
+                "verb": "make",
+                "object": "staff",
+                "confidence": 0.9
+            },
+            {
+                "subject": "they",
+                "verb": "provided",
+                "object": "education",
+                "confidence": 0.9
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "release",
+                "confidence": 0.9
+            },
+            {
+                "subject": "inability",
+                "verb": "master",
+                "object": "mathematics",
+                "confidence": 0.9
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "policy",
+                "confidence": 0.9
+            },
+            {
+                "subject": "Gove",
+                "verb": "recognised",
+                "object": "July",
+                "confidence": 0.9
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "possibility",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "people",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "people",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "society",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "prisoners",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "speech",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "life",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "inability",
+                "verb": "said",
+                "object": "prisoners",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "inability",
+                "verb": "read",
+                "object": "prisoners",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "made",
+                "object": "reoffending",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "sentences",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "education",
+                "verb": "prioritised",
+                "object": "staff",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "want",
+                "object": "learning",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "inability",
+                "verb": "made",
+                "object": "mathematics",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "change",
+                "verb": "implemented",
+                "object": "questions",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "engage",
+                "object": "learning",
+                "confidence": 0.86
+            },
+            {
+                "subject": "they",
+                "verb": "provided",
+                "object": "prisons",
+                "confidence": 0.86
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "job",
+                "confidence": 0.86
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "July",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "people",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "life",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "release",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "need",
+                "object": "literacy",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "make",
+                "object": "society",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "prisoners",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "providing",
+                "object": "prisoners",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "He",
+                "verb": "said",
+                "object": "mathematics",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "He",
+                "verb": "master",
+                "object": "mathematics",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "system",
+                "verb": "earned",
+                "object": "change",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "he",
+                "verb": "said",
+                "object": "questions",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "aim",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "We",
+                "verb": "have",
+                "object": "staff",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "change",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "We",
+                "verb": "said",
+                "object": "adults",
+                "confidence": 0.82
+            },
+            {
+                "subject": "Gove",
+                "verb": "have",
+                "object": "custody",
+                "confidence": 0.82
+            },
+            {
+                "subject": "One",
+                "verb": "do",
+                "object": "things",
+                "confidence": 0.82
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "walls",
+                "confidence": 0.82
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.82
+            },
+            {
+                "subject": "prisoners",
+                "verb": "see",
+                "object": "learning",
+                "confidence": 0.82
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "release",
+                "confidence": 0.82
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "release",
+                "confidence": 0.82
+            },
+            {
+                "subject": "He",
+                "verb": "read",
+                "object": "prisoners",
+                "confidence": 0.82
+            },
+            {
+                "subject": "inability",
+                "verb": "read",
+                "object": "mathematics",
+                "confidence": 0.82
+            },
+            {
+                "subject": "them",
+                "verb": "read",
+                "object": "prisoners",
+                "confidence": 0.82
+            },
+            {
+                "subject": "them",
+                "verb": "master",
+                "object": "prisoners",
+                "confidence": 0.82
+            },
+            {
+                "subject": "them",
+                "verb": "made",
+                "object": "prisoners",
+                "confidence": 0.82
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "July",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "those",
+                "confidence": 0.8
+            },
+            {
+                "subject": "It",
+                "verb": "consider",
+                "object": "employers",
+                "confidence": 0.8
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "release",
+                "confidence": 0.8
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.8
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.8
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "society",
+                "confidence": 0.8
+            },
+            {
+                "subject": "them",
+                "verb": "released",
+                "object": "society",
+                "confidence": 0.8
+            },
+            {
+                "subject": "prisoners",
+                "verb": "make",
+                "object": "staff",
+                "confidence": 0.8
+            },
+            {
+                "subject": "prisoners",
+                "verb": "motivated",
+                "object": "tools",
+                "confidence": 0.8
+            },
+            {
+                "subject": "them",
+                "verb": "reoffending",
+                "object": "mathematics",
+                "confidence": 0.8
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.78
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "walls",
+                "confidence": 0.78
+            },
+            {
+                "subject": "I",
+                "verb": "see",
+                "object": "learning",
+                "confidence": 0.78
+            },
+            {
+                "subject": "I",
+                "verb": "motivated",
+                "object": "learning",
+                "confidence": 0.78
+            },
+            {
+                "subject": "I",
+                "verb": "engage",
+                "object": "learning",
+                "confidence": 0.78
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "opportunities",
+                "confidence": 0.78
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "innovation",
+                "confidence": 0.78
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "opportunities",
+                "confidence": 0.78
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "innovation",
+                "confidence": 0.78
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "opportunities",
+                "confidence": 0.78
+            },
+            {
+                "subject": "inability",
+                "verb": "made",
+                "object": "reoffending",
+                "confidence": 0.78
+            },
+            {
+                "subject": "change",
+                "verb": "recognised",
+                "object": "questions",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Lyon",
+                "verb": "said",
+                "object": "life",
+                "confidence": 0.7600000000000001
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "life",
+                "confidence": 0.7600000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "release",
+                "confidence": 0.76
+            },
+            {
+                "subject": "We",
+                "verb": "said",
+                "object": "custody",
+                "confidence": 0.76
+            },
+            {
+                "subject": "contributors",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.76
+            },
+            {
+                "subject": "them",
+                "verb": "need",
+                "object": "society",
+                "confidence": 0.76
+            },
+            {
+                "subject": "contributors",
+                "verb": "need",
+                "object": "literacy",
+                "confidence": 0.76
+            },
+            {
+                "subject": "contributors",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.76
+            },
+            {
+                "subject": "contributors",
+                "verb": "make",
+                "object": "society",
+                "confidence": 0.76
+            },
+            {
+                "subject": "they",
+                "verb": "run",
+                "object": "tools",
+                "confidence": 0.76
+            },
+            {
+                "subject": "He",
+                "verb": "read",
+                "object": "mathematics",
+                "confidence": 0.76
+            },
+            {
+                "subject": "them",
+                "verb": "read",
+                "object": "mathematics",
+                "confidence": 0.76
+            },
+            {
+                "subject": "inability",
+                "verb": "master",
+                "object": "prisoners",
+                "confidence": 0.76
+            },
+            {
+                "subject": "them",
+                "verb": "master",
+                "object": "reoffending",
+                "confidence": 0.76
+            },
+            {
+                "subject": "system",
+                "verb": "earned",
+                "object": "policy",
+                "confidence": 0.76
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "release",
+                "confidence": 0.74
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "knowledge",
+                "confidence": 0.74
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "knowledge",
+                "confidence": 0.74
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "aim",
+                "confidence": 0.74
+            },
+            {
+                "subject": "One",
+                "verb": "do",
+                "object": "walls",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "society",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "literacy",
+                "confidence": 0.74
+            },
+            {
+                "subject": "We",
+                "verb": "learn",
+                "object": "incentives",
+                "confidence": 0.74
+            },
+            {
+                "subject": "We",
+                "verb": "learn",
+                "object": "staff",
+                "confidence": 0.74
+            },
+            {
+                "subject": "education",
+                "verb": "learn",
+                "object": "incentives",
+                "confidence": 0.74
+            },
+            {
+                "subject": "education",
+                "verb": "learn",
+                "object": "staff",
+                "confidence": 0.74
+            },
+            {
+                "subject": "education",
+                "verb": "make",
+                "object": "incentives",
+                "confidence": 0.74
+            },
+            {
+                "subject": "prisoners",
+                "verb": "want",
+                "object": "learning",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "examples",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "examples",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "opportunities",
+                "confidence": 0.74
+            },
+            {
+                "subject": "inability",
+                "verb": "said",
+                "object": "mathematics",
+                "confidence": 0.74
+            },
+            {
+                "subject": "Lyon",
+                "verb": "said",
+                "object": "release",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "we",
+                "verb": "do",
+                "object": "literacy",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "we",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "things",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "want",
+                "object": "tools",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "He",
+                "verb": "said",
+                "object": "reoffending",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "inability",
+                "verb": "made",
+                "object": "prisoners",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "release",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "said",
+                "object": "people",
+                "confidence": 0.72
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.72
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "society",
+                "confidence": 0.72
+            },
+            {
+                "subject": "prisoners",
+                "verb": "engage",
+                "object": "tools",
+                "confidence": 0.72
+            },
+            {
+                "subject": "they",
+                "verb": "provided",
+                "object": "tools",
+                "confidence": 0.72
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "prisoners",
+                "confidence": 0.72
+            },
+            {
+                "subject": "He",
+                "verb": "made",
+                "object": "mathematics",
+                "confidence": 0.72
+            },
+            {
+                "subject": "prisoners",
+                "verb": "earned",
+                "object": "release",
+                "confidence": 0.72
+            },
+            {
+                "subject": "change",
+                "verb": "said",
+                "object": "July",
+                "confidence": 0.72
+            },
+            {
+                "subject": "change",
+                "verb": "recognised",
+                "object": "July",
+                "confidence": 0.72
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "those",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "possibility",
+                "confidence": 0.7
+            },
+            {
+                "subject": "inquiry",
+                "verb": "Led",
+                "object": "Coates",
+                "confidence": 0.7
+            },
+            {
+                "subject": "It",
+                "verb": "consider",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "It",
+                "verb": "shaping",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "aim",
+                "confidence": 0.7
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "knowledge",
+                "confidence": 0.7
+            },
+            {
+                "subject": "we",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.7
+            },
+            {
+                "subject": "education",
+                "verb": "have",
+                "object": "incentives",
+                "confidence": 0.7
+            },
+            {
+                "subject": "education",
+                "verb": "prioritised",
+                "object": "incentives",
+                "confidence": 0.7
+            },
+            {
+                "subject": "they",
+                "verb": "seen",
+                "object": "examples",
+                "confidence": 0.7
+            },
+            {
+                "subject": "I",
+                "verb": "providing",
+                "object": "innovation",
+                "confidence": 0.7
+            },
+            {
+                "subject": "I",
+                "verb": "providing",
+                "object": "opportunities",
+                "confidence": 0.7
+            },
+            {
+                "subject": "inability",
+                "verb": "read",
+                "object": "reoffending",
+                "confidence": 0.7
+            },
+            {
+                "subject": "He",
+                "verb": "master",
+                "object": "prisoners",
+                "confidence": 0.7
+            },
+            {
+                "subject": "inability",
+                "verb": "master",
+                "object": "reoffending",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "life",
+                "confidence": 0.68
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "people",
+                "confidence": 0.68
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "life",
+                "confidence": 0.68
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "system",
+                "confidence": 0.68
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.68
+            },
+            {
+                "subject": "contributors",
+                "verb": "released",
+                "object": "literacy",
+                "confidence": 0.68
+            },
+            {
+                "subject": "change",
+                "verb": "implemented",
+                "object": "July",
+                "confidence": 0.68
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "things",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "things",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "contributors",
+                "verb": "need",
+                "object": "society",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "have",
+                "object": "staff",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "see",
+                "object": "tools",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "prisoners",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "said",
+                "object": "knowledge",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "knowledge",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "society",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "need",
+                "object": "walls",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "society",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "We",
+                "verb": "make",
+                "object": "staff",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "I",
+                "verb": "providing",
+                "object": "examples",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "said",
+                "object": "prisoners",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "reoffending",
+                "object": "prisoners",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "skills",
+                "confidence": 0.64
+            },
+            {
+                "subject": "It",
+                "verb": "shaping",
+                "object": "employers",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "release",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "release",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "release",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "release",
+                "confidence": 0.64
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "people",
+                "confidence": 0.64
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "literacy",
+                "confidence": 0.64
+            },
+            {
+                "subject": "we",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.64
+            },
+            {
+                "subject": "One",
+                "verb": "get",
+                "object": "literacy",
+                "confidence": 0.64
+            },
+            {
+                "subject": "prisoners",
+                "verb": "make",
+                "object": "incentives",
+                "confidence": 0.64
+            },
+            {
+                "subject": "I",
+                "verb": "see",
+                "object": "tools",
+                "confidence": 0.64
+            },
+            {
+                "subject": "I",
+                "verb": "motivated",
+                "object": "tools",
+                "confidence": 0.64
+            },
+            {
+                "subject": "I",
+                "verb": "engage",
+                "object": "tools",
+                "confidence": 0.64
+            },
+            {
+                "subject": "He",
+                "verb": "read",
+                "object": "reoffending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "them",
+                "verb": "read",
+                "object": "reoffending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "He",
+                "verb": "master",
+                "object": "reoffending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "He",
+                "verb": "made",
+                "object": "reoffending",
+                "confidence": 0.64
+            },
+            {
+                "subject": "inability",
+                "verb": "of",
+                "object": "prisoners",
+                "confidence": 0.6399999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "said",
+                "object": "aim",
+                "confidence": 0.6200000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "July",
+                "confidence": 0.62
+            },
+            {
+                "subject": "One",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.62
+            },
+            {
+                "subject": "One",
+                "verb": "of",
+                "object": "things",
+                "confidence": 0.62
+            },
+            {
+                "subject": "prisoners",
+                "verb": "motivated",
+                "object": "education",
+                "confidence": 0.62
+            },
+            {
+                "subject": "they",
+                "verb": "run",
+                "object": "learning",
+                "confidence": 0.62
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "innovation",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "inability",
+                "verb": "said",
+                "object": "reoffending",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "earned",
+                "object": "change",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "system",
+                "verb": "of",
+                "object": "release",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "change",
+                "verb": "said",
+                "object": "questions",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "people",
+                "confidence": 0.6
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "system",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "walls",
+                "confidence": 0.6
+            },
+            {
+                "subject": "them",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.6
+            },
+            {
+                "subject": "prisoners",
+                "verb": "want",
+                "object": "tools",
+                "confidence": 0.6
+            },
+            {
+                "subject": "system",
+                "verb": "earned",
+                "object": "licence",
+                "confidence": 0.6
+            },
+            {
+                "subject": "system",
+                "verb": "released",
+                "object": "licence",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "things",
+                "confidence": 0.5800000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "job",
+                "confidence": 0.5800000000000001
+            },
+            {
+                "subject": "I",
+                "verb": "secure",
+                "object": "job",
+                "confidence": 0.5800000000000001
+            },
+            {
+                "subject": "inquiry",
+                "verb": "Led",
+                "object": "2016",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "things",
+                "confidence": 0.58
+            },
+            {
+                "subject": "contributors",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.58
+            },
+            {
+                "subject": "contributors",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.58
+            },
+            {
+                "subject": "contributors",
+                "verb": "need",
+                "object": "walls",
+                "confidence": 0.58
+            },
+            {
+                "subject": "contributors",
+                "verb": "make",
+                "object": "walls",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "society",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "provided",
+                "object": "learning",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "seen",
+                "object": "innovation",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "job",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "help",
+                "object": "examples",
+                "confidence": 0.58
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "innovation",
+                "confidence": 0.58
+            },
+            {
+                "subject": "He",
+                "verb": "made",
+                "object": "prisoners",
+                "confidence": 0.58
+            },
+            {
+                "subject": "inability",
+                "verb": "reoffending",
+                "object": "mathematics",
+                "confidence": 0.58
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "system",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "life",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "One",
+                "verb": "do",
+                "object": "literacy",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "One",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "society",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "walls",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "prioritised",
+                "object": "staff",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "release",
+                "verb": "earned",
+                "object": "release",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Gove",
+                "verb": "implemented",
+                "object": "questions",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "he",
+                "verb": "implemented",
+                "object": "questions",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "aim",
+                "confidence": 0.54
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "aim",
+                "confidence": 0.54
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "aim",
+                "confidence": 0.54
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "aim",
+                "confidence": 0.54
+            },
+            {
+                "subject": "I",
+                "verb": "want",
+                "object": "education",
+                "confidence": 0.54
+            },
+            {
+                "subject": "prisoners",
+                "verb": "motivated",
+                "object": "prisons",
+                "confidence": 0.54
+            },
+            {
+                "subject": "I",
+                "verb": "seen",
+                "object": "release",
+                "confidence": 0.54
+            },
+            {
+                "subject": "they",
+                "verb": "do",
+                "object": "things",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "society",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "make",
+                "object": "things",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "we",
+                "verb": "get",
+                "object": "walls",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "get",
+                "object": "things",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "engage",
+                "object": "education",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "providing",
+                "object": "release",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "secure",
+                "object": "examples",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "earned",
+                "object": "policy",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "It",
+                "verb": "shaping",
+                "object": "technology",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "life",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "contributors",
+                "verb": "make",
+                "object": "literacy",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "need",
+                "object": "literacy",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "released",
+                "object": "literacy",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "said",
+                "object": "mathematics",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "He",
+                "verb": "reoffending",
+                "object": "mathematics",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "system",
+                "verb": "released",
+                "object": "policy",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "Providing",
+                "verb": "said",
+                "object": "people",
+                "confidence": 0.5
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "knowledge",
+                "confidence": 0.5
+            },
+            {
+                "subject": "we",
+                "verb": "make",
+                "object": "things",
+                "confidence": 0.5
+            },
+            {
+                "subject": "contributors",
+                "verb": "released",
+                "object": "walls",
+                "confidence": 0.5
+            },
+            {
+                "subject": "We",
+                "verb": "make",
+                "object": "incentives",
+                "confidence": 0.5
+            },
+            {
+                "subject": "prisoners",
+                "verb": "see",
+                "object": "education",
+                "confidence": 0.5
+            },
+            {
+                "subject": "prisoners",
+                "verb": "provided",
+                "object": "education",
+                "confidence": 0.5
+            },
+            {
+                "subject": "I",
+                "verb": "providing",
+                "object": "job",
+                "confidence": 0.5
+            },
+            {
+                "subject": "I",
+                "verb": "need",
+                "object": "opportunities",
+                "confidence": 0.5
+            },
+            {
+                "subject": "I",
+                "verb": "need",
+                "object": "job",
+                "confidence": 0.5
+            },
+            {
+                "subject": "I",
+                "verb": "help",
+                "object": "job",
+                "confidence": 0.5
+            },
+            {
+                "subject": "system",
+                "verb": "earned",
+                "object": "sentences",
+                "confidence": 0.5
+            },
+            {
+                "subject": "system",
+                "verb": "released",
+                "object": "sentences",
+                "confidence": 0.5
+            }
+        ],
+        "svo_relations_ref": [
+            {
+                "subject": "secretary",
+                "verb": "ordered",
+                "object": "review",
+                "confidence": 1.0
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "participate",
+                "object": "prisoners",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "ordered",
+                "object": "review",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "consider",
+                "object": "review",
+                "confidence": 0.9199999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "ordered",
+                "object": "prisoners",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "consider",
+                "object": "prisoners",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "participate",
+                "object": "education",
+                "confidence": 0.8600000000000001
+            },
+            {
+                "subject": "secretary",
+                "verb": "consider",
+                "object": "review",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "participate",
+                "object": "review",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "secretary",
+                "verb": "consider",
+                "object": "prisoners",
+                "confidence": 0.8
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "attend",
+                "object": "education",
+                "confidence": 0.78
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "achieve",
+                "object": "education",
+                "confidence": 0.78
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "attend",
+                "object": "prisoners",
+                "confidence": 0.76
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "ordered",
+                "object": "prisoners",
+                "confidence": 0.72
+            },
+            {
+                "subject": "secretary",
+                "verb": "participate",
+                "object": "prisoners",
+                "confidence": 0.72
+            },
+            {
+                "subject": "secretary",
+                "verb": "ordered",
+                "object": "education",
+                "confidence": 0.7
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "consider",
+                "object": "education",
+                "confidence": 0.7
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "achieve",
+                "object": "prisoners",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "attend",
+                "object": "review",
+                "confidence": 0.64
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "of",
+                "object": "prisoners",
+                "confidence": 0.6399999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "consider",
+                "object": "education",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "participate",
+                "object": "education",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "attend",
+                "object": "education",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "achieve",
+                "object": "education",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "participate",
+                "object": "review",
+                "confidence": 0.6
+            },
+            {
+                "subject": "secretary",
+                "verb": "attend",
+                "object": "prisoners",
+                "confidence": 0.6
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "achieve",
+                "object": "review",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "incentivisation",
+                "verb": "ordered",
+                "object": "education",
+                "confidence": 0.5399999999999999
+            },
+            {
+                "subject": "secretary",
+                "verb": "achieve",
+                "object": "prisoners",
+                "confidence": 0.5199999999999999
+            }
+        ],
+        "svo_relations_facebook/bart-large-cnn": [
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "July",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "possibility",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "release",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "those",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "skills",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "consider",
+                "object": "use",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "people",
+                "confidence": 1.0
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "life",
+                "confidence": 1.0
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "release",
+                "confidence": 0.9800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "those",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "knowledge",
+                "confidence": 0.9400000000000001
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "possibility",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "consider",
+                "object": "technology",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "knowledge",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "release",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "raised",
+                "object": "skills",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "skills",
+                "confidence": 0.9000000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "knowledge",
+                "confidence": 0.9
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "possibility",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "people",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "people",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "who",
+                "verb": "gained",
+                "object": "July",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "people",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "life",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "release",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "them",
+                "verb": "lead",
+                "object": "aim",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "July",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "those",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "consider",
+                "object": "employers",
+                "confidence": 0.8
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "release",
+                "confidence": 0.8
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "life",
+                "confidence": 0.78
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "release",
+                "confidence": 0.76
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "knowledge",
+                "confidence": 0.76
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "release",
+                "confidence": 0.74
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "knowledge",
+                "confidence": 0.74
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "aim",
+                "confidence": 0.74
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "those",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "possibility",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "consider",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "shaping",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "life",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "people",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "life",
+                "confidence": 0.7
+            },
+            {
+                "subject": "them",
+                "verb": "help",
+                "object": "aim",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.7
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "knowledge",
+                "confidence": 0.7
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "knowledge",
+                "confidence": 0.68
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "release",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "release",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "release",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "release",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "who",
+                "verb": "raised",
+                "object": "skills",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "shaping",
+                "object": "employers",
+                "confidence": 0.64
+            },
+            {
+                "subject": "them",
+                "verb": "abiding",
+                "object": "people",
+                "confidence": 0.64
+            },
+            {
+                "subject": "Gove",
+                "verb": "gained",
+                "object": "July",
+                "confidence": 0.62
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "people",
+                "confidence": 0.62
+            },
+            {
+                "subject": "Lyon",
+                "verb": "Providing",
+                "object": "aim",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "help",
+                "object": "aim",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "lead",
+                "object": "aim",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "aim",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "life",
+                "verb": "abiding",
+                "object": "life",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "Lyon",
+                "verb": "abiding",
+                "object": "knowledge",
+                "confidence": 0.52
+            },
+            {
+                "subject": "Inquiry",
+                "verb": "shaping",
+                "object": "technology",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "them",
+                "verb": "Providing",
+                "object": "life",
+                "confidence": 0.5199999999999999
+            }
+        ],
+        "facebook/bart-large-cnn_rouge": {
+            "rouge1": [
+                0.140625,
+                0.42857142857142855,
+                0.2117647058823529
+            ],
+            "rouge2": [
+                0.015873015873015872,
+                0.05,
+                0.024096385542168672
+            ],
+            "rougeL": [
+                0.09375,
+                0.2857142857142857,
+                0.1411764705882353
+            ]
+        },
+        "facebook/bart-large-cnn_rouge_avg": {
+            "avg_rouge1": 0.01256281407035176,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.01256281407035176
+        },
+        "facebook/bart-large-cnn_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.7021276595744681,
+            "of": 1.693827160493827,
+            "nh": -4.7846153846153845,
+            "lf": -3.3191489361702127,
+            "Lost Hallucination": -0.007407407407407408,
+            "rhi": 9.417344567699178,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 341,
+                "I_intersect_G_sim": 343,
+                "R_intersect_G_sim": 33,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_google/pegasus-xsum": [
+            {
+                "subject": "inquiry",
+                "verb": "launched",
+                "object": "England",
+                "confidence": 0.8
+            },
+            {
+                "subject": "inquiry",
+                "verb": "launched",
+                "object": "secretary",
+                "confidence": 0.78
+            },
+            {
+                "subject": "inquiry",
+                "verb": "launched",
+                "object": "prisons",
+                "confidence": 0.7200000000000001
+            },
+            {
+                "subject": "inquiry",
+                "verb": "launched",
+                "object": "education",
+                "confidence": 0.68
+            },
+            {
+                "subject": "inquiry",
+                "verb": "into",
+                "object": "education",
+                "confidence": 0.6399999999999999
+            },
+            {
+                "subject": "inquiry",
+                "verb": "in",
+                "object": "prisons",
+                "confidence": 0.6
+            }
+        ],
+        "google/pegasus-xsum_rouge": {
+            "rouge1": [
+                0.47058823529411764,
+                0.38095238095238093,
+                0.42105263157894735
+            ],
+            "rouge2": [
+                0.125,
+                0.1,
+                0.11111111111111112
+            ],
+            "rougeL": [
+                0.17647058823529413,
+                0.14285714285714285,
+                0.15789473684210528
+            ]
+        },
+        "google/pegasus-xsum_rouge_avg": {
+            "avg_rouge1": 0.0297029702970297,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.0297029702970297
+        },
+        "google/pegasus-xsum_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 1.7714285714285714,
+            "of": 1.976878612716763,
+            "nh": -61.166666666666664,
+            "lf": -8.914285714285715,
+            "Lost Hallucination": -0.005780346820809248,
+            "rhi": 71.10985411505644,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 341,
+                "I_intersect_G_sim": 342,
+                "R_intersect_G_sim": 31,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_t5-large": [
+            {
+                "subject": "inquiry",
+                "verb": "report",
+                "object": "2016",
+                "confidence": 1.0
+            },
+            {
+                "subject": "it",
+                "verb": "consider",
+                "object": "use",
+                "confidence": 1.0
+            },
+            {
+                "subject": "it",
+                "verb": "consider",
+                "object": "technology",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "it",
+                "verb": "consider",
+                "object": "employers",
+                "confidence": 0.8
+            },
+            {
+                "subject": "it",
+                "verb": "consider",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "it",
+                "verb": "shaping",
+                "object": "learning",
+                "confidence": 0.7
+            },
+            {
+                "subject": "it",
+                "verb": "shaping",
+                "object": "employers",
+                "confidence": 0.64
+            },
+            {
+                "subject": "it",
+                "verb": "shaping",
+                "object": "technology",
+                "confidence": 0.5199999999999999
+            }
+        ],
+        "t5-large_rouge": {
+            "rouge1": [
+                0.2,
+                0.42857142857142855,
+                0.27272727272727276
+            ],
+            "rouge2": [
+                0.022727272727272728,
+                0.05,
+                0.03125000000000001
+            ],
+            "rougeL": [
+                0.13333333333333333,
+                0.2857142857142857,
+                0.18181818181818182
+            ]
+        },
+        "t5-large_rouge_avg": {
+            "avg_rouge1": 0.014184397163120567,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.014184397163120567
+        },
+        "t5-large_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 1.5675675675675675,
+            "of": 1.9655172413793103,
+            "nh": -45.375,
+            "lf": -8.432432432432432,
+            "Lost Hallucination": -0.005747126436781609,
+            "rhi": 54.8476623174899,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 341,
+                "I_intersect_G_sim": 342,
+                "R_intersect_G_sim": 29,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        },
+        "svo_relations_gpt-3.5-turbo": [
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "sentences",
+                "confidence": 1.0
+            },
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "skills",
+                "confidence": 1.0
+            },
+            {
+                "subject": "director",
+                "verb": "described",
+                "object": "provision",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "Alliance",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "July",
+                "confidence": 1.0
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "end",
+                "confidence": 1.0
+            },
+            {
+                "subject": "prisoners",
+                "verb": "investigate",
+                "object": "possibility",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "possibility",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "qualifications",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "obtain",
+                "object": "qualifications",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "idleness",
+                "confidence": 0.9600000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "sentences",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "sentences",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "sentences",
+                "confidence": 0.9200000000000002
+            },
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "jail",
+                "confidence": 0.9
+            },
+            {
+                "subject": "director",
+                "verb": "described",
+                "object": "knowledge",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "speech",
+                "confidence": 0.8800000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "obtain",
+                "object": "skills",
+                "confidence": 0.86
+            },
+            {
+                "subject": "inquiry",
+                "verb": "led",
+                "object": "Coates",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "Gove",
+                "verb": "called",
+                "object": "life",
+                "confidence": 0.8400000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "skills",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "skills",
+                "confidence": 0.8200000000000001
+            },
+            {
+                "subject": "they",
+                "verb": "obtain",
+                "object": "jail",
+                "confidence": 0.82
+            },
+            {
+                "subject": "prisoners",
+                "verb": "commissioned",
+                "object": "Coates",
+                "confidence": 0.8
+            },
+            {
+                "subject": "prisoners",
+                "verb": "commissioned",
+                "object": "possibility",
+                "confidence": 0.8
+            },
+            {
+                "subject": "prisoners",
+                "verb": "investigate",
+                "object": "Coates",
+                "confidence": 0.8
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "Coates",
+                "confidence": 0.8
+            },
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "possibility",
+                "confidence": 0.8
+            },
+            {
+                "subject": "inquiry",
+                "verb": "commissioned",
+                "object": "Coates",
+                "confidence": 0.76
+            },
+            {
+                "subject": "inquiry",
+                "verb": "commissioned",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "inquiry",
+                "verb": "investigate",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "they",
+                "verb": "investigate",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "qualifications",
+                "confidence": 0.76
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "possibility",
+                "confidence": 0.76
+            },
+            {
+                "subject": "prisoners",
+                "verb": "obtain",
+                "object": "qualifications",
+                "confidence": 0.76
+            },
+            {
+                "subject": "they",
+                "verb": "obtain",
+                "object": "sentences",
+                "confidence": 0.76
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "skills",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "skills",
+                "confidence": 0.74
+            },
+            {
+                "subject": "director",
+                "verb": "described",
+                "object": "aim",
+                "confidence": 0.74
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "sentences",
+                "confidence": 0.72
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "sentences",
+                "confidence": 0.72
+            },
+            {
+                "subject": "prisoners",
+                "verb": "released",
+                "object": "jail",
+                "confidence": 0.7
+            },
+            {
+                "subject": "inquiry",
+                "verb": "led",
+                "object": "possibility",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "investigate",
+                "object": "sentences",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "qualifications",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "qualifications",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "qualifications",
+                "confidence": 0.6799999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "obtain",
+                "object": "skills",
+                "confidence": 0.6599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "learn",
+                "object": "Coates",
+                "confidence": 0.64
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "skills",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "jail",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "jail",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "jail",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "obtain",
+                "object": "jail",
+                "confidence": 0.6199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "commissioned",
+                "object": "sentences",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "commissioned",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "commissioned",
+                "object": "possibility",
+                "confidence": 0.6
+            },
+            {
+                "subject": "inquiry",
+                "verb": "investigate",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "investigate",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "prisoners",
+                "verb": "serving",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "they",
+                "verb": "serving",
+                "object": "Coates",
+                "confidence": 0.6
+            },
+            {
+                "subject": "director",
+                "verb": "described",
+                "object": "system",
+                "confidence": 0.6
+            },
+            {
+                "subject": "prisoners",
+                "verb": "investigate",
+                "object": "skills",
+                "confidence": 0.58
+            },
+            {
+                "subject": "inquiry",
+                "verb": "commissioned",
+                "object": "sentences",
+                "confidence": 0.56
+            },
+            {
+                "subject": "inquiry",
+                "verb": "serving",
+                "object": "sentences",
+                "confidence": 0.56
+            },
+            {
+                "subject": "prisoners",
+                "verb": "led",
+                "object": "Coates",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "qualifications",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "obtain",
+                "object": "sentences",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "they",
+                "verb": "obtain",
+                "object": "possibility",
+                "confidence": 0.5599999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "investigate",
+                "object": "qualifications",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "inquiry",
+                "verb": "released",
+                "object": "possibility",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "learn",
+                "object": "possibility",
+                "confidence": 0.5199999999999999
+            },
+            {
+                "subject": "prisoners",
+                "verb": "commissioned",
+                "object": "skills",
+                "confidence": 0.5
+            },
+            {
+                "subject": "they",
+                "verb": "released",
+                "object": "jail",
+                "confidence": 0.5
+            }
+        ],
+        "gpt-3.5-turbo_rouge": {
+            "rouge1": [
+                0.12790697674418605,
+                0.5238095238095238,
+                0.205607476635514
+            ],
+            "rouge2": [
+                0.011764705882352941,
+                0.05,
+                0.01904761904761905
+            ],
+            "rougeL": [
+                0.09302325581395349,
+                0.38095238095238093,
+                0.14953271028037382
+            ]
+        },
+        "gpt-3.5-turbo_rouge_avg": {
+            "avg_rouge1": 0.022598870056497175,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.022598870056497175
+        },
+        "gpt-3.5-turbo_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.6226415094339622,
+            "of": 1.6786570743405276,
+            "nh": -3.9740259740259742,
+            "lf": -2.943396226415094,
+            "Lost Hallucination": -0.023980815347721823,
+            "rhi": 8.262745941448262,
+            "semantic_similarities": {
+                "I_intersect_R_sim": 341,
+                "I_intersect_G_sim": 350,
+                "R_intersect_G_sim": 33,
+                "I_intersect_R_intersect_G_sim": 0.001
+            }
+        }
+    }
+}

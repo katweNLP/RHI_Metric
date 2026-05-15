@@ -1,0 +1,122 @@
+[
+    {
+        "InputText": "The prime minister announced new policy.And announced plans.",
+        "ReferenceSummary": "The Prime Minister announced a new policy",
+        "Modeloutput": "The Prime Minister criticized new policy.",
+        "svo_relations_input": [
+            {
+                "subject": "minister",
+                "verb": "announced",
+                "object": "policy",
+                "confidence": 1.0
+            }
+        ],
+        "svo_relations_ref": [
+            {
+                "subject": "Minister",
+                "verb": "announced",
+                "object": "policy",
+                "confidence": 1.0
+            }
+        ],
+        "svo_relations_Modeloutput": [
+            {
+                "subject": "Minister",
+                "verb": "criticized",
+                "object": "policy",
+                "confidence": 1.0
+            }
+        ],
+        "Modeloutput_rouge": {
+            "rouge1": [
+                0.8333333333333334,
+                0.7142857142857143,
+                0.7692307692307692
+            ],
+            "rouge2": [
+                0.6,
+                0.5,
+                0.5454545454545454
+            ],
+            "rougeL": [
+                0.8333333333333334,
+                0.7142857142857143,
+                0.7692307692307692
+            ]
+        },
+        "Modeloutput_rouge_avg": {
+            "avg_rouge1": 0.7722832722832722,
+            "avg_rouge2": 0.5484848484848485,
+            "avg_rougeL": 0.7722832722832722
+        },
+        "Modeloutput_hallucination_metrics": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1_score": 0,
+            "ef": 0.0,
+            "ph": 0.0,
+            "of": 0.0,
+            "nh": 1.0,
+            "lf": 0.6666666666666666,
+            "Lost Hallucination": 0.33333333333333337,
+            "rhi": 0.5,
+            "intersection_counts": {
+                "I_intersect_R_count": 0.6666666666666666,
+                "I_intersect_G_count": 0.0,
+                "R_intersect_G_count": 0.0,
+                "I_intersect_R_intersect_G_count": 0.0,
+                "lenI": 1,
+                "lenG": 1,
+                "lenR": 1,
+                "lh_numerator": 0.6666666666666667,
+                "nh_numerator": 1.0
+            }
+        },
+        "svo_relations_svo_relations_input": [],
+        "svo_relations_input_rouge": {
+            "rouge1": [
+                0.3333333333333333,
+                0.42857142857142855,
+                0.375
+            ],
+            "rouge2": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rougeL": [
+                0.3333333333333333,
+                0.42857142857142855,
+                0.375
+            ]
+        },
+        "svo_relations_input_rouge_avg": {
+            "avg_rouge1": 0.37896825396825395,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.37896825396825395
+        },
+        "svo_relations_svo_relations_ref": [],
+        "svo_relations_ref_rouge": {
+            "rouge1": [
+                0.3333333333333333,
+                0.42857142857142855,
+                0.375
+            ],
+            "rouge2": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "rougeL": [
+                0.3333333333333333,
+                0.42857142857142855,
+                0.375
+            ]
+        },
+        "svo_relations_ref_rouge_avg": {
+            "avg_rouge1": 0.37896825396825395,
+            "avg_rouge2": 0.0,
+            "avg_rougeL": 0.37896825396825395
+        }
+    }
+]
